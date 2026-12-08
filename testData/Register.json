@@ -1,0 +1,38 @@
+[{
+    "testcase":"femaleRegistrationform",
+    "url":"https://demoqa.com/automation-practice-form",
+    "firstname":"Shree",
+    "lastname":"Sant",
+    "email":"bhagyasagar12@gmail.com",
+    "gender":"Female",
+    "phonenumber":"7276426224",
+    "year":"1991",
+    "month":"March",
+    "day":"8",
+    "subject":"Maths",
+    "hobbies":["Reading","Music"],
+    "file":"C:/Users/Manish/Desktop/Manish.txt",
+    "currentaddress":"Hyderabad",
+    "state":"Rajasthan",
+    "city":"Jaipur"
+},
+
+
+{
+    "testcase":"maleRegistrationform",
+    "url":"https://demoqa.com/automation-practice-form",
+    "firstname":"Ram",
+    "lastname":"Sant",
+    "email":"Ram12@gmail.com",
+    "gender":"Male",
+    "phonenumber":"7845985248",
+    "year":"2001",
+    "month":"July",
+    "day":"8",
+    "subject":"English",
+    "hobbies":["Sports","Music"],
+    "file":"C:/Users/Manish/Desktop/Manish.txt",
+    "currentaddress":"Pune",
+    "state":"Rajasthan",
+    "city":"Jaipur"
+}]
